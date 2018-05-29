@@ -1,0 +1,38 @@
+## SmartPack-Kernel Manager is a modified version of official Kernel Adiutor, which is originally developed by Willi Ye aka Grarak. All the credits goes to the original developer.
+([Webpage](https://sunilpaulmathew.github.io/smartpack/))
+## Added features over official KA
+
+* Advanced Charge Control Interface for yank555.lu's Fast Charge
+* CPU Input Boost (Sultanxda) Control
+* Boeffla Sound (Please note: Currently requires some changes in boeffla_sound.c. Please refer [this](https://github.com/SmartPack/SmartPack-Kernel-Project_kltexxx/commit/d2cb5948f31997070e334d60523c86d24139d051) commit).
+* Boeffla Charge Level Interface (Please note: Currently requires some changes in charge_level.c. Please refer [this](https://github.com/SmartPack/Boeffla-Kernel-unofficial-kltexxx/commit/4e22b13b8f1b0c22dff9600e7c1c93e3cc5dad9b) commit).
+* Spectrum support in-built
+* Display Backlight Control
+* SELinux Switch
+* Auto-updates (in *About* page)
+* Boeffla Wakelock Blocker Driver Control
+* Real-time Charging Status
+* LED Blink/Fade support
+* Significantly modified (for SmartPack-Kernel) OTA implementation
+* Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager)
+
+## Download
+### ! [Download latest build](https://github.com/SmartPack/SmartPack-Kernel-Manager/blob/master/download/com.smartpack.kernelmanager.apk?raw=true) ! [All builds](https://github.com/SmartPack/SmartPack-Kernel-Manager/releases) !
+
+## [Change-logs](https://raw.githubusercontent.com/SmartPack/SmartPack-Kernel-Manager/master/change-logs.md)
+
+## Credits
+
+#### Willi Ye aka Grarak
+
+* [Official Kernel Adiutor](https://github.com/Grarak/KernelAdiutor)
+
+In addition to official Kernel Adiutor and its related dependencies, I used codes from the following people:
+
+#### Joe Maples
+
+* [Spectrum](https://github.com/frap129/spectrum)
+
+#### Javier Santos
+
+* [AppUpdater](https://github.com/javiersantos/AppUpdater)
