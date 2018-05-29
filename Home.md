@@ -17,7 +17,7 @@
 * Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager)
 
 ## Donations
-If you want to appreciate my work, please consider donating to me as is it will help me to continue my projects more active, although it is not at all necessary.
+If you want to appreciate my work, please consider donating to me as it is helpful to continue my projects more active, although it is not at all necessary.
 
 [![PayPal](https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-200px.png)](https://www.paypal.me/sunilpaulmathew)
 
