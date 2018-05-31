@@ -18,6 +18,12 @@
 * Significantly modified (for SmartPack-Kernel) OTA implementation
 * Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager)
 
+## How to access OTA updates (exclusive for SmartPack-Kernel)
+* Navigate to *Other* --> *Kernel Updates*
+* Select the kernel downlaod page (Note: if there is more than one page, make sure to select the proper one)
+* Go to *Kernel Updates*
+* *Download* and *Install* the latest version (Note: Custom recovery is required)
+
 ## Donations
 If you want to appreciate my work, please consider donating to me as it is helpful to continue my projects more active, although it is not at all necessary.
 
