@@ -24,7 +24,7 @@
 * Go to *Kernel Updates*
 * *Download* and *Install* the latest version (Note: Custom recovery is required)
 
-## How-to updates (App)
+## How-to access App updates
 * Open the app and wait for the update notification (new pop-up message will arrive only if an update available)
 * Alternatively, navigate to *About* page and click *Check for Updates*
 * Follow on-screen instructions.
