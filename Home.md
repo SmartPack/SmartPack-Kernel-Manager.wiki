@@ -3,6 +3,9 @@
 
 ![SmartPack-Kernel Manager](https://raw.githubusercontent.com/sunilpaulmathew/sunilpaulmathew.github.io/master/asset/pic021.jpg)
 
+## Disclaimer
+_**This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.**_
+
 ## Added features over official KA
 * Advanced Charge Control Interface for yank555.lu's Fast Charge
 * CPU Input Boost (Sultanxda) Control
