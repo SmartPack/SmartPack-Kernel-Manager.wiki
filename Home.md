@@ -21,11 +21,11 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * Significantly modified (for SmartPack-Kernel) OTA implementation
 * Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager)
 
-## How-to access OTA updates (exclusive for SmartPack-Kernel)
-* Navigate to *Other* --> *Kernel Updates*
-* Select the kernel download page (Note: if there is more than one page, make sure to select the proper one)
-* Go to *Kernel Updates*
-* *Download* and *Install* the latest version (Note: Custom recovery is required)
+## How-to access Kernel updates (exclusive for SmartPack-Kernel)
+* Navigate to *Other* --> *SmartPack*
+* Click *Download* to get the latest version of SmartPack-kernel for your device.
+* Once the download complete, click *Reboot Recovery* within the same page.
+* Install the above-downloaded kernel zip file in the recovery and reboot.
 
 ## How-to access App updates
 * Open the app and wait for the update notification (new pop-up message will arrive only if an update available)
