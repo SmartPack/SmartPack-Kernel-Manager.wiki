@@ -7,25 +7,31 @@
 _**This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.**_
 
 ## Added features over official KA
-* Advanced Charge Control Interface for yank555.lu's Fast Charge
-* CPU Input Boost (Sultanxda) Control
-* Boeffla Sound (Please note: Currently requires some changes in boeffla_sound.c. Please refer [this](https://github.com/SmartPack/SmartPack-Kernel-Project_kltexxx/commit/d2cb5948f31997070e334d60523c86d24139d051) commit).
-* Boeffla Charge Level Interface (Please note: Currently requires some changes in charge_level.c. Please refer [this](https://github.com/SmartPack/Boeffla-Kernel-unofficial-kltexxx/commit/4e22b13b8f1b0c22dff9600e7c1c93e3cc5dad9b) commit).
-* Spectrum support in-built
-* Display Backlight Control
-* SELinux Switch
-* Auto-updates (in *About* page)
-* Boeffla Wakelock Blocker Driver Control
-* Real-time Charging Status
-* LED Blink/Fade support
-* Significantly modified (for SmartPack-Kernel) OTA implementation
-* Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager)
+* CPU Input Boost (Sultanxda).
+* Simple MSM Thermal (Sultanxda).
+* Advanced Control for Fast Charge (yank555.lu) & Boeffla Charge Level Interface (Lord Boeffla).
+* Boeffla (Lord Boeffla) & Faux Sound (Faux123) Control (with per-channel headphone gain).
+* In-built Spectrum Support (frap129).
+* Adreno Boost (flar2).
+* MSM Sleeper (flar2).
+* Boeffla Wakelock Blocker (Lord Boeffla).
+* Display Backlight Control (Min & Max).
+* SELinux Switch.
+* WireGuard version information.
+* Auto-updates (in *About* page).
+* Real-time Charging Status.
+* LED Blink/Fade support.
+* Device & android version specific kernel download & Auto flashing for supported devices.
+* Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager).
+* Also compatible with stock & other kernels
+* And much more…
 
 ## How-to access Kernel updates (exclusive for SmartPack-Kernel)
 * Navigate to *Other* --> *SmartPack*
-* Click *Download* to get the latest version of SmartPack-kernel for your device.
-* Once the download complete, click *Reboot Recovery* within the same page.
-* Install the above-downloaded kernel zip file in the recovery and reboot.
+* Click *Download and Flash* to get the latest version of SmartPack-kernel for your device.
+* Warning! Downloading will take some time to complete. So, please be patient.
+* Once the download complete, you will be notified by the app with a new popup message.
+* Follow on-screen instructions.
 
 ## How-to access App updates
 * Open the app and wait for the update notification (new pop-up message will arrive only if an update available)
