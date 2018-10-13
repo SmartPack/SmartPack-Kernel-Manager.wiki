@@ -33,6 +33,8 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * Once the download complete, you will be notified by the app with a new popup message.
 * Follow on-screen instructions.
 
+[Video Guide](https://www.youtube.com/watch?v=M2QNDc1FyZA)
+
 ## How-to access App updates
 * Open the app and wait for the update notification (new pop-up message will arrive only if an update available)
 * Alternatively, navigate to *About* page and click *Check for Updates*
