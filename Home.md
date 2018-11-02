@@ -1,7 +1,7 @@
 ## SmartPack-Kernel Manager is a modified version of official Kernel Adiutor, which is originally developed by Willi Ye aka Grarak. All the credits goes to the original developer.
-([Webpage](https://sunilpaulmathew.github.io/smartpack/))
+([Webpage](https://smartpack.github.io/spkm/))
 
-![SmartPack-Kernel Manager](https://raw.githubusercontent.com/sunilpaulmathew/sunilpaulmathew.github.io/master/asset/pic021.jpg)
+![SmartPack-Kernel Manager](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic008.jpg)
 
 ## Disclaimer
 _**This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.**_
