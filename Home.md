@@ -10,7 +10,8 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * CPU Input Boost (Sultanxda).
 * Simple MSM Thermal (Sultanxda).
 * Advanced Control for Fast Charge (yank555.lu) & Boeffla Charge Level Interface (Lord Boeffla).
-* Boeffla (Lord Boeffla) & Faux Sound (Faux123) Control (with per-channel headphone gain).
+* Boeffla Sound Control (Lord Boeffla)
+* Significantly different Faux Sound implementation.
 * In-built Spectrum Support (frap129).
 * Adreno Boost (flar2).
 * MSM Sleeper (flar2).
