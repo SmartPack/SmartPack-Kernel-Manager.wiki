@@ -29,7 +29,8 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 
 ## How-to access Kernel updates (exclusive for SmartPack-Kernel)
 * Navigate to *Other* --> *SmartPack*
-* Click *Download and Flash* to get the latest version of SmartPack-kernel for your device.
+* Click the *Latest Version* to see an update available.
+* Click *Get It!* to get the latest version of SmartPack-Kernel for your device.
 * Warning! Downloading will take some time to complete. So, please be patient.
 * Once the download complete, you will be notified by the app with a new popup message.
 * Follow on-screen instructions.
