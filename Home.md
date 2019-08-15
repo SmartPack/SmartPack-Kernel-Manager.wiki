@@ -7,10 +7,11 @@
 _**This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.**_
 
 ## Added features over official KA
+* Option to flash recovery zip files while running Android OS.
 * CPU Input Boost (Sultanxda).
 * Simple MSM Thermal (Sultanxda).
 * Advanced Control for Fast Charge (yank555.lu) & Boeffla Charge Level Interface (Lord Boeffla).
-* Boeffla Sound Control (Lord Boeffla)
+* Boeffla Sound Control (Lord Boeffla).
 * Significantly different Faux Sound implementation.
 * In-built Spectrum Support (frap129).
 * Adreno Boost (flar2).
@@ -23,14 +24,15 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * Real-time Charging Status.
 * LED Blink/Fade support.
 * Device & android version specific kernel download & Auto flashing for supported devices.
-* Dedicated Frequently Asked Questions (FAQ) section for SmartPack-Kernel (Manager).
-* Also compatible with stock & other kernels
+* Dedicated Frequently Asked Questions (FAQ) section.
+* Also compatible with any devices and kernels.
 * And much more…
 
 ## How-to access Kernel updates (exclusive for SmartPack-Kernel)
 * Navigate to *Other* --> *SmartPack*
 * Click the *Latest Version* to see an update available.
-* Click *Get It!* to get the latest version of SmartPack-Kernel for your device.
+* A new pop-up message will appear, depends on availability of an update
+* Click *Download*, if available, on the new pop-up message.
 * Warning! Downloading will take some time to complete. So, please be patient.
 * Once the download complete, you will be notified by the app with a new popup message.
 * Follow on-screen instructions.
@@ -59,6 +61,10 @@ If you want to appreciate my work, please consider donating to me as it is helpf
 * [Official Kernel Adiutor](https://github.com/Grarak/KernelAdiutor)
 
 In addition to official Kernel Adiutor and its related dependencies, I used codes from the following people:
+
+#### Chris Renshaw
+
+* [Auto-flash](https://github.com/osm0sis)
 
 #### Joe Maples
 
