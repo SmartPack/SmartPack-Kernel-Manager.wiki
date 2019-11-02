@@ -23,21 +23,9 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * Auto-updates (in *About* page).
 * Real-time Charging Status.
 * LED Blink/Fade support.
-* Device & android version specific kernel download & Auto flashing for supported devices.
 * Dedicated Frequently Asked Questions (FAQ) section.
 * Also compatible with any devices and kernels.
 * And much more…
-
-## How-to access Kernel updates (exclusive for SmartPack-Kernel)
-* Navigate to *Other* --> *SmartPack*
-* Click the *Latest Version* to see an update available.
-* A new pop-up message will appear, depends on availability of an update
-* Click *Download*, if available, on the new pop-up message.
-* Warning! Downloading will take some time to complete. So, please be patient.
-* Once the download complete, you will be notified by the app with a new popup message.
-* Follow on-screen instructions.
-
-[Video Guide](https://www.youtube.com/watch?v=M2QNDc1FyZA)
 
 ## How-to access App updates
 * Open the app and wait for the update notification (new pop-up message will arrive only if an update available)
