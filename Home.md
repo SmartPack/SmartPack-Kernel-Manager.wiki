@@ -33,9 +33,12 @@ _**This program is distributed in the hope that it will be useful, but WITHOUT A
 * Follow on-screen instructions.
 
 ## Donations
-If you want to appreciate my work, please consider donating to me as it is helpful to continue my projects more active, although it is not at all necessary.
+If you like to appreciate my work, please consider donating to me (either via [PayPal](https://www.paypal.me/sunilpaulmathew/), or [Ko-fi](https://ko-fi.com/sunilpaulmathew/), or by purchasing the [SmartPack Donation Package](https://play.google.com/store/apps/details?id=com.smartpack.donate) from playstore) as it is helpful to continue my projects more active, although it is not at all necessary.<br>
+<br><strong>Please note</strong>: Purchasing the donation package will unlock some hidden features in this app.
 
-[![PayPal](https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-200px.png)](https://www.paypal.me/sunilpaulmathew)
+[![PayPal](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic005.png)](https://www.paypal.me/sunilpaulmathew/)
+[![Google Play](http://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=com.smartpack.donate)
+[![Ko-fi](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic010.png)](https://ko-fi.com/sunilpaulmathew/)
 
 ## Download
 ### ! [Download latest build](https://github.com/SmartPack/SmartPack-Kernel-Manager/blob/master/download/com.smartpack.kernelmanager.apk?raw=true) ! [All builds](https://github.com/SmartPack/SmartPack-Kernel-Manager/releases) !
@@ -50,7 +53,7 @@ If you want to appreciate my work, please consider donating to me as it is helpf
 
 In addition to official Kernel Adiutor and its related dependencies, I used codes from the following people:
 
-#### Chris Renshaw
+#### Chris Renshaw aka osm0sis
 
 * [Auto-flash](https://github.com/osm0sis)
 
