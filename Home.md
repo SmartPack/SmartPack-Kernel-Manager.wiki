@@ -1,16 +1,19 @@
 ## SmartPack-Kernel Manager is a modified version of official Kernel Adiutor, which is originally developed by Willi Ye aka Grarak. All the credits goes to the original developer.
 ([Webpage](https://smartpack.github.io/spkm/))
 
-![SmartPack-Kernel Manager](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic008.jpg)
+[![SmartPack-Kernel Manager](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/watch?v=XPb27Zb-_bk&t=42s)
 
 ## Disclaimer
 _**This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.**_
 
 ## Added features over official KA
 * Option to flash recovery zip files while running Android OS.
+* A simple and user-friendly Custom Controller, which is totally different to that of the official KA.
+* A Script Manager to easily create, import, edit and execute any properly formatted shell scripts.
 * CPU Input Boost (Sultanxda).
 * Simple MSM Thermal (Sultanxda).
 * Advanced Control for Fast Charge (yank555.lu) & Boeffla Charge Level Interface (Lord Boeffla).
+* K-Lapse Support (tanish2k09)
 * Boeffla Sound Control (Lord Boeffla).
 * Significantly different Faux Sound implementation.
 * In-built Spectrum Support (frap129).
