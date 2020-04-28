@@ -1,6 +1,6 @@
-* [Home](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki)
-* [Added features over official KA](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#added-features-over-official-ka)
-* [How-to-access App Updates](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#how-to-access-app-updates)?
+* [Introduction](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki)
+* [Disclaimer](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#disclaimer)
 * [Download](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#download)
-* [Change-logs](https://raw.githubusercontent.com/SmartPack/SmartPack-Kernel-Manager/master/change-logs.md)
+* [Features](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#features)
+* [Donations](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#donations)
 * [Credits](https://github.com/SmartPack/SmartPack-Kernel-Manager/wiki#credits)
