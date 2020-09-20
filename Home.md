@@ -9,10 +9,12 @@ _This program is distributed in the hope that it will be useful, but WITHOUT ANY
 ## Download
 [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
      alt=""
-     height="80">](https://play.google.com/store/apps/details?id=com.smartpack.kernelmanager)
+     height="80">](https://play.google.com/store/apps/details?id=com.smartpack.kernelmanager.release)
 [<img src="https://i.ibb.co/q0mdc4Z/get-it-on-github.png"
      alt=""
      height="80">](https://github.com/SmartPack/SmartPack-Kernel-Manager/releases/latest)
+
+Please note that the package id of **PlayStore** and **GitHub** versions are different. Which means, you can't simply switch between them easily. You may consider the PlayStore version as the **stable** one and the other as a **beta**. Please stay on the one you like the most.
 
 ## Features
 * Almost all the features available in Kernel Adiutor.
