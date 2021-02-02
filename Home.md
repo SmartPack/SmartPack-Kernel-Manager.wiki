@@ -1,7 +1,7 @@
 ![](https://github.com/SmartPack/SmartPack-Kernel-Manager/blob/master/banner.png)
 
 ## Introduction
-Welcome to the wiki page of SmartPack-Kernel Manager, a heavily modified version of Kernel Adiutor originally developed by Willi Ye aka Grarak. All the credits go to the original developer.<br>
+Welcome to the wiki page of SmartPack-Kernel Manager, a heavily modified version of Kernel Adiutor originally developed by Willi Ye aka Grarak. All the credits go to the original developer.
 
 ## Disclaimer
 _This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details._
@@ -10,6 +10,9 @@ _This program is distributed in the hope that it will be useful, but WITHOUT ANY
 [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
      alt=""
      height="80">](https://play.google.com/store/apps/details?id=com.smartpack.kernelmanager.release)
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
+     alt=""
+     height="80">](https://f-droid.org/packages/com.smartpack.kernelmanager)
 [<img src="https://i.ibb.co/q0mdc4Z/get-it-on-github.png"
      alt=""
      height="80">](https://github.com/SmartPack/SmartPack-Kernel-Manager/releases/latest)
@@ -40,12 +43,28 @@ Please note that the package id of **PlayStore** and **GitHub** versions are dif
 * And much more…
 
 ## Donations
-If you like to appreciate my work, please consider donating to me (either via [PayPal](https://www.paypal.me/sunilpaulmathew/), or [Ko-fi](https://ko-fi.com/sunilpaulmathew/), or by purchasing the [SmartPack Donation Package](https://play.google.com/store/apps/details?id=com.smartpack.donate) from playstore) as it is helpful to continue my projects more active, although it is not at all necessary.<br>
-<br><strong>Please note</strong>: Purchasing the donation package will unlock some hidden features in this app.
+If you like to appreciate my efforts to provide this applications entirely free, non-intrusive and without Ads, please consider supporting the development in some way. Maintaining this project (along with other android applications maintained by me - more than 10 applications at the time of last updating this page on February 02, 2021) takes the most majority of free time in my life. So, each and every support from the android community will be hugely appreciated.
 
-[![PayPal](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic005.png)](https://www.paypal.me/sunilpaulmathew/)
-[![Google Play](http://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=com.smartpack.donate)
-[![Ko-fi](https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic010.png)](https://ko-fi.com/sunilpaulmathew/)
+Currently, I can accept donations via via [Liberapay](https://liberapay.com/sunilpaulmathew/donate), [PayPal](https://www.paypal.me/menacherry/), [Ko-fi](https://ko-fi.com/sunilpaulmathew/), or [SmartPack Donation Package](https://play.google.com/store/apps/details?id=com.smartpack.donate).
+
+[<img src="https://liberapay.com/assets/widgets/donate.svg"
+     alt=""
+     height="50">](https://liberapay.com/sunilpaulmathew/donate/)
+[<img src="https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic005.png"
+     alt=""
+     height="50">](https://www.paypal.me/menacherry/)
+[<img src="https://raw.githubusercontent.com/SmartPack/SmartPack.github.io/master/asset/pic010.png"
+     alt=""
+     height="50">](https://ko-fi.com/sunilpaulmathew/)
+[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
+     alt=""
+     height="50">](https://play.google.com/store/apps/details?id=com.smartpack.donate)
+
+<h3 style="color: blue">Some other ways to support this project includes, but not limited to</h3>
+
+* Leave a good rating or/and review in [Google Play](https://play.google.com/store/apps/details?id=com.smartpack.kernelmanager.release) (It's free)!
+* Help me to translate this applications into your local language (or improve existing translations).
+* Share good words about this application with others (family, friends, and other enthusiastic android users).
 
 ## Credits
 
@@ -68,7 +87,13 @@ If you like to appreciate my work, please consider donating to me (either via [P
 #### Translations
 * [jason5545](https://github.com/jason5545), Chinese (Traditional)
 * [Roiyaru](https://github.com/Roiyaru), Chinese (simplified)
+* [YFdyh000](https://github.com/yfdyh000), Chinese (simplified)
+* [zhmars](https://github.com/zhmars), Chinese (simplified)
 * [Andrey](https://github.com/andrey167), Russian
 * [Lennoard Silva](https://github.com/Lennoard), Portuguese (Brazilian)
+* [SmgKhOaRn](https://github.com/SmgKhOaRn), Korean
 * [kiratt](http://4pda.ru/forum/index.php?showuser=5859577), Russian/Ukrainian
 * [Mikesew1320](https://github.com/Mikesew1320), Amharic
+* [free-bots](https://github.com/free-bots), German
+* Alejandro YT, Spanish
+* [Fruity-0](https://github.com/Fruity-0), Polish
