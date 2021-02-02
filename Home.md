@@ -43,9 +43,7 @@ Please note that the package id of **PlayStore** and **GitHub** versions are dif
 * And much more…
 
 ## Donations
-If you like to appreciate my efforts to provide this applications entirely free, non-intrusive and without Ads, please consider supporting the development in some way. Maintaining this project (along with other android applications maintained by me - more than 10 applications at the time of last updating this page on February 02, 2021) takes the most majority of free time in my life. So, each and every support from the android community will be hugely appreciated.
-
-Currently, I can accept donations via via [Liberapay](https://liberapay.com/sunilpaulmathew/donate), [PayPal](https://www.paypal.me/menacherry/), [Ko-fi](https://ko-fi.com/sunilpaulmathew/), or [SmartPack Donation Package](https://play.google.com/store/apps/details?id=com.smartpack.donate).
+If you like to appreciate my efforts to provide this application entirely free, non-intrusive and without Ads, please consider supporting the development in some way. Maintaining this project (along with other android applications maintained by me - more than 10 applications at the time of last updating this page on February 02, 2021) takes the most majority of free time in my life. So, each and every support from the android community will be hugely appreciated.
 
 [<img src="https://liberapay.com/assets/widgets/donate.svg"
      alt=""
@@ -63,7 +61,7 @@ Currently, I can accept donations via via [Liberapay](https://liberapay.com/suni
 <h3 style="color: blue">Some other ways to support this project includes, but not limited to</h3>
 
 * Leave a good rating or/and review in [Google Play](https://play.google.com/store/apps/details?id=com.smartpack.kernelmanager.release) (It's free)!
-* Help me to translate this applications into your local language (or improve existing translations).
+* Help me to translate this application into your local language (or improve existing translations).
 * Share good words about this application with others (family, friends, and other enthusiastic android users).
 
 ## Credits
